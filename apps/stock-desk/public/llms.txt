@@ -1,0 +1,19 @@
+# Stock Desk
+
+> Free Chinese and English US stock dashboard with K-line charts, a watchlist, an IPO calendar, auto-translated finance news, $100,000 beginner paper trading, and a shareable paper-trading card.
+
+美股实时交易台：免费中英文美股看板，含 K 线、自选、新股日历、自动翻译财经快讯、10 万美元新手模拟盘和战绩分享图。免登录，模拟盘不动用真钱。
+
+## Pages
+
+- [Overview](https://stock-desk-aba4.apps.grok.bot/): Market overview, watchlist, IPO preview, and finance headlines.
+- [Market](https://stock-desk-aba4.apps.grok.bot/market): Live quotes, Chinese and English stock search, watchlist, and K-line charts.
+- [Paper trading](https://stock-desk-aba4.apps.grok.bot/desk): $100,000 beginner and pro paper trading, plus a downloadable share card.
+- [IPO calendar](https://stock-desk-aba4.apps.grok.bot/ipo): Upcoming and recent US listings.
+- [Finance news](https://stock-desk-aba4.apps.grok.bot/news): Auto-updating finance headlines with Chinese translations.
+
+## Notes
+
+- Free to use. No login required.
+- Paper trading uses virtual funds only. It does not place broker orders or use real money.
+- Quotes and K-line charts come from Yahoo Finance. IPO listings come from Nasdaq, NYSE, and SEC EDGAR. News comes from public finance headlines and an X finance snapshot.

@@ -1,0 +1,346 @@
+export type Provider = "openai" | "anthropic" | "google" | "deepseek" | "xai";
+export type Category = "coding" | "writing" | "reasoning" | "budget";
+export type ModelStatus = "current" | "legacy" | "retired" | "third-party";
+
+export type Model = {
+  id: string;
+  name: string;
+  provider: Provider;
+  input: number;
+  output: number;
+  context: number;
+  category: Category;
+  status: ModelStatus;
+  noteEn: string;
+  noteZh: string;
+  source: string;
+  /** Optional alternate rates applied by UI toggles. */
+  alt?: {
+    jan2027?: { input: number; output: number };
+    offPeak?: { input: number; output: number };
+    longPrompt?: { input: number; output: number; over: number };
+  };
+};
+
+export type Plan = {
+  id: string;
+  nameEn: string;
+  nameZh: string;
+  price: number;
+  noteEn: string;
+  noteZh: string;
+};
+
+export const PRICING_AS_OF = "29 Dec 2026";
+export const PRICING_AS_OF_ZH = "2026年12月29日";
+
+export const PLANS: Plan[] = [
+  {
+    id: "chatgpt-plus",
+    nameEn: "ChatGPT Plus",
+    nameZh: "ChatGPT Plus",
+    price: 20,
+    noteEn: "US list price, $20/mo",
+    noteZh: "美国标价，每月 $20",
+  },
+  {
+    id: "claude-pro",
+    nameEn: "Claude Pro",
+    nameZh: "Claude Pro",
+    price: 20,
+    noteEn: "US list price, $20/mo",
+    noteZh: "美国标价，每月 $20",
+  },
+  {
+    id: "gemini-advanced",
+    nameEn: "Google AI Pro",
+    nameZh: "Google AI Pro",
+    price: 19.99,
+    noteEn: "Formerly Gemini Advanced, $19.99/mo",
+    noteZh: "原 Gemini Advanced，每月 $19.99",
+  },
+  {
+    id: "supergrok",
+    nameEn: "SuperGrok / Grok Premium",
+    nameZh: "SuperGrok / Grok Premium",
+    price: 30,
+    noteEn: "Current comparable Grok plan is $30/mo",
+    noteZh: "当前对标套餐为每月 $30",
+  },
+];
+
+export const MODELS: Model[] = [
+  {
+    id: "gpt-6-3-astra",
+    name: "GPT-6.3 Astra",
+    provider: "openai",
+    input: 8,
+    output: 40,
+    context: 1_050_000,
+    category: "reasoning",
+    status: "current",
+    noteEn: "OpenAI flagship. Short-context Standard rates.",
+    noteZh: "OpenAI 旗舰。短上下文标准价。",
+    source: "https://developers.openai.com/api/docs/pricing",
+  },
+  {
+    id: "gpt-6-2-sol",
+    name: "GPT-6.2 Sol",
+    provider: "openai",
+    input: 2,
+    output: 10,
+    context: 1_050_000,
+    category: "coding",
+    status: "current",
+    noteEn: "Everyday OpenAI workhorse for coding and agents.",
+    noteZh: "日常编程与智能体的主力模型。",
+    source: "https://developers.openai.com/api/docs/pricing",
+  },
+  {
+    id: "gpt-6-1-terra",
+    name: "GPT-6.1 Terra",
+    provider: "openai",
+    input: 1,
+    output: 5,
+    context: 1_050_000,
+    category: "writing",
+    status: "current",
+    noteEn: "Fast writing and visual reasoning tier.",
+    noteZh: "写作与视觉推理的高速档。",
+    source: "https://developers.openai.com/api/docs/pricing",
+  },
+  {
+    id: "gpt-6-luna",
+    name: "GPT-6 Luna",
+    provider: "openai",
+    input: 0.1,
+    output: 0.5,
+    context: 1_050_000,
+    category: "budget",
+    status: "current",
+    noteEn: "OpenAI budget tier. Named replacement for GPT-4o / GPT-4.1.",
+    noteZh: "OpenAI 低价档，也是 GPT-4o / GPT-4.1 的官方替代。",
+    source: "https://developers.openai.com/api/docs/pricing",
+  },
+  {
+    id: "gpt-4o",
+    name: "GPT-4o",
+    provider: "openai",
+    input: 2.5,
+    output: 10,
+    context: 128_000,
+    category: "writing",
+    status: "legacy",
+    noteEn: "Deprecated. API shutdown scheduled 14 Jan 2027.",
+    noteZh: "已弃用，计划于 2027年1月14日关闭 API。",
+    source: "https://developers.openai.com/api/docs/deprecations",
+  },
+  {
+    id: "gpt-4-1",
+    name: "GPT-4.1",
+    provider: "openai",
+    input: 2,
+    output: 8,
+    context: 1_047_576,
+    category: "coding",
+    status: "legacy",
+    noteEn: "Deprecated. API shutdown scheduled 14 Jan 2027.",
+    noteZh: "已弃用，计划于 2027年1月14日关闭 API。",
+    source: "https://developers.openai.com/api/docs/deprecations",
+  },
+  {
+    id: "o3-mini",
+    name: "o3-mini",
+    provider: "openai",
+    input: 1.1,
+    output: 4.4,
+    context: 200_000,
+    category: "reasoning",
+    status: "retired",
+    noteEn: "Shut down 23 Oct 2026. Last published list price shown for reference.",
+    noteZh: "已于 2026年10月23日关闭。此处为最后公布标价，仅供对照。",
+    source: "https://developers.openai.com/api/docs/models/o3-mini",
+  },
+  {
+    id: "claude-sonnet-5-6",
+    name: "Claude Sonnet 5.6",
+    provider: "anthropic",
+    input: 2,
+    output: 10,
+    context: 1_000_000,
+    category: "coding",
+    status: "current",
+    noteEn: "Best Claude mix of speed and intelligence.",
+    noteZh: "Claude 速度与智能的均衡档。",
+    source: "https://platform.claude.com/docs/en/about-claude/pricing",
+  },
+  {
+    id: "claude-haiku-5-5",
+    name: "Claude Haiku 5.5",
+    provider: "anthropic",
+    input: 0.1,
+    output: 0.5,
+    context: 1_000_000,
+    category: "budget",
+    status: "current",
+    noteEn: "Base rate for prompts up to 100K tokens. Longer prompts cost more.",
+    noteZh: "提示不超过 10 万 token 的基础价。更长提示更贵。",
+    source: "https://platform.claude.com/docs/en/about-claude/pricing",
+    alt: { longPrompt: { input: 0.5, output: 2.5, over: 100_000 } },
+  },
+  {
+    id: "claude-opus-5-6",
+    name: "Claude Opus 5.6",
+    provider: "anthropic",
+    input: 4,
+    output: 20,
+    context: 1_000_000,
+    category: "reasoning",
+    status: "current",
+    noteEn: "Anthropic default for long-running coding and knowledge work.",
+    noteZh: "适合长时间编程与知识工作的默认旗舰。",
+    source: "https://platform.claude.com/docs/en/models/overview",
+  },
+  {
+    id: "gemini-3-8-flash",
+    name: "Gemini 3.8 Flash",
+    provider: "google",
+    input: 0.75,
+    output: 3.75,
+    context: 1_050_000,
+    category: "budget",
+    status: "current",
+    noteEn: "Intro rate through 31 Dec 2026. Doubles to $1.50 / $7.50 on 1 Jan 2027.",
+    noteZh: "优惠价截至 2026年12月31日。2027年1月1日起翻倍为 $1.50 / $7.50。",
+    source: "https://aistudio.google.com/docs/pricing",
+    alt: { jan2027: { input: 1.5, output: 7.5 } },
+  },
+  {
+    id: "gemini-4-hydrogen",
+    name: "Gemini 4 Hydrogen",
+    provider: "google",
+    input: 1.5,
+    output: 7.5,
+    context: 1_000_000,
+    category: "coding",
+    status: "current",
+    noteEn: "Current Gemini everyday coding and agent model.",
+    noteZh: "当前 Gemini 日常编程与智能体模型。",
+    source: "https://aistudio.google.com/docs/pricing",
+  },
+  {
+    id: "gemini-3-1-pro",
+    name: "Gemini 3.1 Pro Preview",
+    provider: "google",
+    input: 2,
+    output: 12,
+    context: 1_050_000,
+    category: "reasoning",
+    status: "current",
+    noteEn: "Rates for prompts up to 200K tokens. Longer prompts cost more.",
+    noteZh: "提示不超过 20 万 token 的价格。更长提示更贵。",
+    source: "https://aistudio.google.com/docs/pricing",
+    alt: { longPrompt: { input: 4, output: 18, over: 200_000 } },
+  },
+  {
+    id: "gemini-4-carbon",
+    name: "Gemini 4 Carbon",
+    provider: "google",
+    input: 4,
+    output: 20,
+    context: 1_000_000,
+    category: "reasoning",
+    status: "current",
+    noteEn: "Google’s most capable reasoning model. Paid tier only.",
+    noteZh: "Google 最强推理模型，仅付费档可用。",
+    source: "https://aistudio.google.com/docs/pricing",
+  },
+  {
+    id: "deepseek-flash",
+    name: "DeepSeek Flash",
+    provider: "deepseek",
+    input: 0.3,
+    output: 1.2,
+    context: 1_000_000,
+    category: "budget",
+    status: "current",
+    noteEn: "Official API. Peak cache-miss rates. Off-peak is half.",
+    noteZh: "官方 API。高峰未命中缓存价。低谷价为一半。",
+    source: "https://api-docs.deepseek.com/quick_start/pricing/",
+    alt: { offPeak: { input: 0.15, output: 0.6 } },
+  },
+  {
+    id: "deepseek-v4-pro",
+    name: "DeepSeek V4 Pro",
+    provider: "deepseek",
+    input: 1.32,
+    output: 3.96,
+    context: 1_000_000,
+    category: "reasoning",
+    status: "current",
+    noteEn: "Official API. Peak cache-miss rates. Off-peak is half.",
+    noteZh: "官方 API。高峰未命中缓存价。低谷价为一半。",
+    source: "https://api-docs.deepseek.com/quick_start/pricing/",
+    alt: { offPeak: { input: 0.66, output: 1.98 } },
+  },
+  {
+    id: "deepseek-v3",
+    name: "DeepSeek V3",
+    provider: "deepseek",
+    input: 0.27,
+    output: 1.1,
+    context: 65_536,
+    category: "budget",
+    status: "third-party",
+    noteEn: "No longer on DeepSeek’s official price list. Last widely published first-party rate; still quoted by some hosts.",
+    noteZh: "已不在 DeepSeek 官方价目表。此处为最后广泛公布的一方价格，部分第三方仍在报价。",
+    source: "https://api-docs.deepseek.com/quick_start/pricing/",
+  },
+  {
+    id: "deepseek-r1",
+    name: "DeepSeek R1",
+    provider: "deepseek",
+    input: 0.55,
+    output: 2.19,
+    context: 65_536,
+    category: "reasoning",
+    status: "third-party",
+    noteEn: "No longer on DeepSeek’s official price list. Last widely published first-party rate; still quoted by some hosts.",
+    noteZh: "已不在 DeepSeek 官方价目表。此处为最后广泛公布的一方价格，部分第三方仍在报价。",
+    source: "https://api-docs.deepseek.com/quick_start/pricing/",
+  },
+  {
+    id: "grok-4-7",
+    name: "Grok 4.7",
+    provider: "xai",
+    input: 2,
+    output: 6,
+    context: 500_000,
+    category: "coding",
+    status: "current",
+    noteEn: "xAI flagship. Short-context rates under 200K prompt tokens.",
+    noteZh: "xAI 旗舰。提示低于 20 万 token 的短上下文价。",
+    source: "https://docs.grok.com/developers/pricing",
+  },
+  {
+    id: "grok-4-3",
+    name: "Grok 4.3",
+    provider: "xai",
+    input: 1.25,
+    output: 2.5,
+    context: 1_000_000,
+    category: "budget",
+    status: "current",
+    noteEn: "Lower-cost Grok tier with a 1M context window.",
+    noteZh: "更低价的 Grok 档，上下文 100 万 token。",
+    source: "https://docs.grok.com/developers/pricing",
+  },
+];
+
+export const PROVIDER_LABEL: Record<Provider, { en: string; zh: string }> = {
+  openai: { en: "OpenAI", zh: "OpenAI" },
+  anthropic: { en: "Anthropic", zh: "Anthropic" },
+  google: { en: "Google", zh: "Google" },
+  deepseek: { en: "DeepSeek", zh: "DeepSeek" },
+  xai: { en: "xAI", zh: "xAI" },
+};

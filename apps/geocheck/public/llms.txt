@@ -1,0 +1,9 @@
+# GeoCheck
+
+> Free AI Search Visibility (GEO / AI SEO) auditor and 1-click fix generator.
+
+GeoCheck inspects a public website’s live robots.txt, llms.txt, HTML metadata, JSON-LD, and sitemap.xml, then returns a 0–100 GEO readiness score with evidence.
+
+## Key pages
+
+- [Auditor](/): Paste a public URL to run a live GEO audit.

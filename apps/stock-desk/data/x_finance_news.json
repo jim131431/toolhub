@@ -1,0 +1,562 @@
+{
+  "captured_at": "2026-12-29T16:17:26.972678+08:00",
+  "source": "X",
+  "stories_count": 16,
+  "posts_count": 13,
+  "stories": [
+    {
+      "id": "2137550899123724556",
+      "title": "U.S. Goods Trade Deficit Hits Record $162.7 Billion in November",
+      "hook": "Imports of computers, semiconductors, and AI equipment soared, pushing the U.S. goods trade gap to a historic $162.7 billion last November.",
+      "summary": "The deficit widened 8.7% from October's $149.7 billion, as exports dropped 3% to $210.9 billion while imports climbed 1.8% to $373.6 billion. Capital goods imports jumped 5.2% monthly and nearly 77% yearly to $181.5 billion, fueled by demand for high-tech gear tied to AI data center growth. This marked the fifth straight month of expanding shortfalls, surpassing the prior record of $158.7 billion from March 2025, with analysts noting potential drag on fourth-quarter GDP estimates.",
+      "zh_title": "美国 11 月商品贸易逆差创 1627 亿美元纪录",
+      "zh_summary": "美国 11 月商品贸易逆差较 10 月扩大 8.7%，连续第五个月扩大。出口下降 3%，进口增长 1.8%，其中 AI 数据中心相关的高科技设备推高了资本品进口。分析人士认为这可能拖累第四季度 GDP 预期。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-29T07:11:18.000Z",
+      "url": "https://x.com/i/trending/2137550899123724556",
+      "tickers": []
+    },
+    {
+      "id": "2136908037973745873",
+      "title": "Nvidia's Free Cash Flow Tops Rivals and Apple in AI Boom",
+      "hook": "Nvidia's trailing twelve-month free cash flow hit $148.7 billion, outpacing Apple at $136.1 billion and the combined total of Micron, AMD, Broadcom, and Intel.",
+      "summary": "Charts highlight Nvidia's dominance, with analyst projections showing its revenue growing 504% over five years, ahead of Broadcom's 371% and Big Tech peers like Microsoft and Meta at 150%. Persistent AI chip shortages, like a 55% demand gap for H100 equivalents in late 2026, are set to widen, fueling the cycle through 2029. Broadcom gains notice with 245% AI revenue growth to $22.3 billion, while Nvidia holds over 65% market share by 2028 despite custom chips rising.",
+      "zh_title": "AI 热潮下，英伟达自由现金流领先同行和苹果",
+      "zh_summary": "X 上分享的分析显示，投资者仍看好英伟达在 AI 芯片领域的领先地位。分析师预测英伟达未来五年营收增长 504%，AI 芯片供应短缺也可能持续。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-29T06:52:03.000Z",
+      "url": "https://x.com/i/trending/2136908037973745873",
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "AAPL"
+      ]
+    },
+    {
+      "id": "2137747548580323555",
+      "title": "IREN Shares Dip to $14 as AI Power Investors Spot Opportunity",
+      "hook": "IREN Limited's stock has dropped sharply to around $14, but savvy traders see unchanged strong fundamentals and better risk-reward in the booming AI compute race.",
+      "summary": "The company earned major validation in Texas, with ERCOT classifying 3.2 gigawatts across four projects as Base Load for priority grid access to support data centers, including existing Microsoft contracts at Childress. Rising GPU rental prices—like B300 chips up 11.6% to $8.49 per hour—highlight surging demand, while IREN builds in-house expertise for liquid-cooled AI factories. Trading at low multiples like 1.11x forward sales, a large revenue backlog, and high short interest draw buyers despite construction and regulatory risks.",
+      "zh_title": "IREN 股价回落至 14 美元，AI 电力投资者关注机会",
+      "zh_summary": "德克萨斯州电网运营机构将 IREN 四个项目共 3.2 吉瓦的用电需求归类为基础负荷，使其数据中心可优先接入电网。GPU 租赁价格上涨显示需求旺盛，但项目建设和监管风险仍然存在。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-29T06:04:18.000Z",
+      "url": "https://x.com/i/trending/2137747548580323555",
+      "tickers": [
+        "IREN"
+      ]
+    },
+    {
+      "id": "2137616368899928491",
+      "title": "Xerox Stock Surges 88% on AI Cyberattack Print-Backup Fears",
+      "hook": "Traders are rushing into Xerox shares, betting AI-powered hacks will force companies to print documents and go offline for safety.",
+      "summary": "Xerox stock jumped 35% in one day to $1.77 and 88% over five days, pushing its market cap to $220–240 million amid heavy volume and 47.5% short interest that could trigger a squeeze. The rally stems from executives printing key info like contact lists as a hedge against CrowdStrike-documented AI cyberattacks, drawing retail buyers and comparisons to Dunder Mifflin. While fundamentals show declining $1.87 billion Q3 revenue and high debt, the 2024 $404 million ITsavvy acquisition offers some longer-term hope beyond printers.",
+      "zh_title": "担忧 AI 网络攻击，施乐股价五天上涨 88%",
+      "zh_summary": "X 上的消息称，施乐单日上涨 35% 至 1.77 美元，五天累计上涨 88%。有企业高管重新打印重要资料以应对网络攻击，带动散户买入，同时较高的做空比例可能加剧涨势。施乐自身仍面临收入下滑和高负债。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-29T06:03:31.000Z",
+      "url": "https://x.com/i/trending/2137616368899928491",
+      "tickers": [
+        "XRX"
+      ]
+    },
+    {
+      "id": "2137784535689429179",
+      "title": "Nvidia Shares Recover to $141.85 Amid AI Optimism and Export Worries",
+      "hook": "Nvidia's stock climbed back near $141.85 by the end of 2026 trading, shaking off a December dip to $119 as traders hedge bets on AI growth against new China export curbs.",
+      "summary": "The shares bounced almost 19% from mid-December lows, with buyers stepping in after an intraday drop below $139, supported by technical signals like bullish engulfing candles and RSI divergence. Traders on Bitget used puts on tokenized holdings to protect positions—for instance, a $130 strike put limited losses from $2,500 to $800 if the stock fell to $110. While Evercore forecasts Nvidia holding over 65% of AI chip revenue through 2028 and valuations look reasonable at 15 times trailing earnings, upcoming U.S. restrictions effective January 1 add volatility as markets watch for reactions.",
+      "zh_title": "英伟达回升至 141.85 美元，AI 乐观情绪与出口担忧并存",
+      "zh_summary": "英伟达已较 12 月中旬低点反弹近 19%，盘中跌破 139 美元后有买盘入场。Evercore 预计到 2028 年英伟达仍将占据 AI 芯片收入的 65% 以上，但 1 月 1 日生效的美国新限制可能增加波动。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-29T05:41:20.000Z",
+      "url": "https://x.com/i/trending/2137784535689429179",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "2137696943761764770",
+      "title": "IonQ Joins S&P MidCap 400 Index, Boosting Shares After Hours",
+      "hook": "IonQ's addition to a major index means everyday investors could soon hold quantum computing stock in their 401(k)s. Shares jumped 6 percent in after-hours trading on the news.",
+      "summary": "S&P Dow Jones Indices announced late December 28 that IonQ will replace Equitable Holdings in the S&P MidCap 400, effective January 4, 2027, ahead of Equitable's acquisition by Corebridge Financial. Index funds tracking the roughly $397 billion benchmark, like BlackRock’s IJH and State Street’s MDY, may need to buy tens of millions of shares, sparking talk of mechanical inflows. IonQ closed at $29.57 after a 4.67 percent drop but rose in after-hours, amid projections for quantum sector revenue to nearly triple from $677 million in 2026 to $1.9 billion in 2028.",
+      "zh_title": "IonQ 将纳入标普中盘 400 指数，盘后股价上涨",
+      "zh_summary": "标普道琼斯指数公司于 12 月 28 日晚宣布，IonQ 将于 2027 年 1 月 4 日起取代 Equitable Holdings，进入标普中盘 400 指数。跟踪该指数的基金可能需要买入 IonQ 股票。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-29T05:41:06.000Z",
+      "url": "https://x.com/i/trending/2137696943761764770",
+      "tickers": [
+        "IONQ",
+        "EQH"
+      ]
+    },
+    {
+      "id": "2137778569787183483",
+      "title": "U.S. Dollar Index Hits 106.4 Amid Trader Debate on Peak or Push Higher",
+      "hook": "The U.S. Dollar Index closed the year near 106.4 after an 8% rally, leaving traders glued to charts wondering if it's ready to climb to 107 or roll over.",
+      "summary": "Starting the year at 95.55, the index surged steadily and accelerated late, delivering one of its strongest annual gains since 2022. Traders remain divided: some see a top with a drop to the 80s ahead, while others eye targets at 107.15 or even 112, citing bullish pennant patterns and support above key moving averages. The outcome could sway commodities, emerging markets, gold, bitcoin, and risk assets into 2027, fueled by U.S. growth and rate gaps.",
+      "zh_title": "美元指数触及 106.4，交易员分歧加大",
+      "zh_summary": "美元指数年初为 95.55，今年持续走强。部分交易员认为美元已接近顶部，另一些则看向 107.15 甚至更高。美元后续走势可能影响大宗商品、新兴市场、黄金和比特币。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-29T05:17:09.000Z",
+      "url": "https://x.com/i/trending/2137778569787183483",
+      "tickers": []
+    },
+    {
+      "id": "2137683387913511072",
+      "title": "Rare Earth Stocks Surge on U.S.-China AI Chip Tensions",
+      "hook": "On December 28, rare earth stocks jumped as U.S. curbs on AI chips to China raised fears of Beijing's retaliation in vital minerals.",
+      "summary": "The Export Controls Modernization Act, passing Congress with strong support and set for January 1, tightens limits on advanced AI chips and equipment to China. Investors highlighted America's dependence on China, which supplied 71% of U.S. rare earth imports from 2021-2024 and dominates global refining and magnet production. Stocks like Critical Metals ($CRML) rose nearly 20%, USA Rare Earth ($USAR) gained 13%, and MP Materials ($MP) advanced amid high volume, as traders bet on supply-chain shifts away from China.",
+      "zh_title": "中美 AI 芯片紧张局势推动稀土股上涨",
+      "zh_summary": "X 上的消息称，美国收紧先进 AI 芯片及设备对华出口的相关法案将于 1 月 1 日起生效。投资者关注美国对华稀土供应的依赖，Critical Metals 上涨近 20%，USA Rare Earth 上涨 13%，MP Materials 也有所上涨。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-29T03:01:16.000Z",
+      "url": "https://x.com/i/trending/2137683387913511072",
+      "tickers": [
+        "CRML",
+        "USAR",
+        "MP"
+      ]
+    },
+    {
+      "id": "2137665122344554593",
+      "title": "SoFi Stock Drops 50% Despite Record Growth and Raised Outlook",
+      "hook": "SoFi's shares have fallen over 50% this year to around $13, even as the company posts accelerating growth and bold targets for 2027.",
+      "summary": "The fintech bank reported record Q3 results in October, with adjusted net revenue up 44% to $1.4 billion, net income rising 73% to $241 million, and members growing 35% to 17.1 million. Management raised 2026 guidance and set 2027 goals of $6.4 billion in revenue and $0.90 EPS, trading at about 15 times that estimate. CEO Anthony Noto bought $2.25 million in shares earlier in 2026, signaling confidence, while deposits hit $51.3 billion and its SOFIUSD stablecoin reached $760 million. Investors divide on whether the low price offers a bargain or hides risks like competition and credit losses.",
+      "zh_title": "SoFi 业绩创纪录并上调预期，股价仍下跌 50%",
+      "zh_summary": "SoFi 第三季度调整后净收入同比增长 44%，达到 14 亿美元，并上调了 2026 年业绩预期。尽管业绩增长，股价仍明显下跌，投资者对其是否值得买入，以及竞争和信贷损失风险存在分歧。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-29T01:08:39.000Z",
+      "url": "https://x.com/i/trending/2137665122344554593",
+      "tickers": [
+        "SOFI"
+      ]
+    },
+    {
+      "id": "2137660740354068911",
+      "title": "Intel Stock Climbs 2.4% Amid AI GPU Buzz and Export Worries",
+      "hook": "Intel's shares bucked the chip sector slump, jumping from an early dip near $55.91 to close at $58.44 on heavy trading volume.",
+      "summary": "The gain came as investors eyed Intel's upcoming D270 GPU for AI inference, already showing strong results with models like DeepSeek and Qwen4, with sampling underway before CES 2027 availability. It stood out against broader pressures from U.S. export curbs on advanced chips to China and TSMC's planned 5-10% price hikes on key nodes starting 2027, which some see boosting U.S.-focused Intel. While trailing Nvidia and AMD in scale and valuation, Intel drew optimism for its data-center momentum, foundry potential, and geopolitical edges, with technicals pointing toward $64-$70 targets.",
+      "zh_title": "英特尔上涨 2.4%，市场关注新 AI 推理芯片",
+      "zh_summary": "英伟达以外，英特尔即将推出的 D270 AI 推理芯片引发关注，目前正在提供样品。与此同时，投资者也在权衡美国对华先进芯片出口限制，以及台积电计划于 2027 年提高关键制程价格的影响。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-29T00:11:09.000Z",
+      "url": "https://x.com/i/trending/2137660740354068911",
+      "tickers": [
+        "INTC"
+      ]
+    },
+    {
+      "id": "2137639091567010213",
+      "title": "Investors Pile into SCHD ETF as 2026 Ends Strong",
+      "hook": "A cheerful 'Good morning stackers!' kicked off the buzz, as folks shared plans to load up on SCHD shares right before year's end.",
+      "summary": "The Schwab U.S. Dividend Equity ETF ($SCHD) has jumped over 5% since its December 16 low near $33.01, now trading around $34.89–$34.94, drawing buyers who see it as a solid pick in an uptrend. Since early 2025, it has delivered 37.08% returns, beating the S&P 500's 26.62%, with assets now topping $125 billion—the largest dividend ETF. Investors mix it with other funds for steady income, like one with 2,476 shares pulling in about $50 weekly, while a new European version ($YLDU) offers similar screens for overseas holders.",
+      "zh_title": "年末资金流入红利 ETF SCHD",
+      "zh_summary": "SCHD 自 12 月 16 日约 33.01 美元的低点以来上涨超过 5%，近期交易价约 34.9 美元。X 上的消息称，该基金资产已超过 1250 亿美元，一些投资者将其与其他基金搭配以获取稳定收入。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-28T20:05:00.000Z",
+      "url": "https://x.com/i/trending/2137639091567010213",
+      "tickers": [
+        "SCHD"
+      ]
+    },
+    {
+      "id": "2137634767801843748",
+      "title": "US Stocks Drop $500 Billion at Open on Trump Cuba Strikes and AI Chip Curbs",
+      "hook": "Traders returned from holiday break to a shocking wave of red across screens, with $500 billion in market value gone in the first 10 minutes.",
+      "summary": "Major indexes opened sharply lower on December 28, 2026, led by steep declines in tech and AI stocks like Nvidia, Broadcom, AMD, Meta, Alphabet, Microsoft, Amazon, and Tesla. The selloff followed President Trump's announcement of US strikes on Cuban military sites and his decision to let AI chip export restrictions to China take effect January 1. By midday, the Nasdaq fell 0.7%, S&P 500 dropped 0.4%, and Dow steadied near flat, with thin holiday volume amplifying the early panic.",
+      "zh_title": "美国对古巴实施打击及 AI 芯片限制引发美股低开",
+      "zh_summary": "X 上的消息称，12 月 28 日美股主要指数大幅低开，科技股和 AI 相关股票领跌。市场受到美国打击古巴军事设施，以及 AI 芯片对华出口限制将于 1 月 1 日起生效的影响。至午间跌幅收窄，纳斯达克跌 0.7%，标普 500 跌 0.4%。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-28T19:47:12.000Z",
+      "url": "https://x.com/i/trending/2137634767801843748",
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "META",
+        "GOOGL",
+        "MSFT",
+        "AMZN",
+        "TSLA"
+      ]
+    },
+    {
+      "id": "2137630289317007659",
+      "title": "Netlist Shares Jump 12% on SK Hynix Licensing Buzz",
+      "hook": "Netlist's stock rocketed past $6 on Monday, fueled by buzzing options trades and hopes for a fresh deal with SK hynix.",
+      "summary": "The memory chipmaker's shares opened at $5.21, hit a high of $6.26, and traded on volume several times the average, lifting its market cap near $2.3 billion. Heavy call option activity, especially in April 2027 contracts, caught eyes, with traders reporting quick 75% profits. Chatter linked the surge to Netlist's patents against rivals like Micron and CEO C.K. Hong's past mention of SK hynix as a licensing target, echoing prior deals worth hundreds of millions with Samsung and Micron. While no deal is confirmed, the rally reflects speculation around SK hynix's accelerated HBM4E production for AI needs.",
+      "zh_title": "与 SK 海力士授权传闻推动 Netlist 上涨 12%",
+      "zh_summary": "Netlist 股价一度触及 6.26 美元，成交量为平均水平的数倍。市场猜测该公司可能围绕 AI 存储需求与 SK 海力士达成专利授权，但目前尚无交易得到确认。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-28T19:28:20.000Z",
+      "url": "https://x.com/i/trending/2137630289317007659",
+      "tickers": [
+        "NLST"
+      ]
+    },
+    {
+      "id": "2137611471513333937",
+      "title": "BlackBerry Stock Climbs Above $13 on Volume Surge After Strong Earnings",
+      "hook": "BlackBerry's stock shook off early dips and powered back over $13 amid heavy trading volume in the final days of 2026. Traders are eyeing its resilience near recent highs.",
+      "summary": "The rebound follows BlackBerry's fiscal third-quarter results on December 17, with revenue up 15% to $163.7 million and adjusted EBITDA soaring 81% to $52.6 million. QNX automotive software hit a record $93 million in revenue, up 35%, backed by a $1.2 billion royalty backlog, while the company raised its full-year outlook for the third straight quarter. Despite a dip in secure communications, technical charts show higher lows and support from moving averages, fueling optimism for 2027 as the stock recovers from earlier $3 lows.",
+      "zh_title": "黑莓财报表现强劲，股价放量升破 13 美元",
+      "zh_summary": "黑莓 12 月 17 日公布的第三财季营收同比增长 15%，达到 1.637 亿美元。汽车软件 QNX 营收创下 9300 万美元的纪录。黑莓连续第三个季度上调全年业绩预期。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-28T18:19:29.000Z",
+      "url": "https://x.com/i/trending/2137611471513333937",
+      "tickers": [
+        "BB"
+      ]
+    },
+    {
+      "id": "2137589359557632403",
+      "title": "QQQ Posts Record Post-Christmas Gap Down Amid Geopolitical Tensions",
+      "hook": "The first trading day after Christmas hit hard for tech investors, with the QQQ ETF gapping sharply lower on news of U.S. strikes in Cuba and tighter chip export rules.",
+      "summary": "The Invesco QQQ Trust, tracking the Nasdaq-100, opened near $676 after closing at $680.84 on Christmas Eve and fell toward $672, marking the largest post-Christmas gap down in its history. The decline followed U.S. military strikes on Cuban targets like a naval shipyard and drone facilities in Havana, plus President Trump's decision to let legislation restricting advanced chip exports to China take effect without his signature. Tech stocks led the selloff, with heavy put option buying and potential leveraged ETF selling adding pressure, while QQQ hovered around $674–$675 by midday amid choppy trading.",
+      "zh_title": "地缘政治紧张，QQQ 出现圣诞后创纪录低开",
+      "zh_summary": "X 上的消息称，QQQ 在 12 月 28 日开盘于 676 美元附近，前一交易日收于 680.84 美元，盘中一度跌向 672 美元。美国对古巴的军事打击和先进芯片对华出口限制加剧了科技股抛售。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-28T16:46:02.000Z",
+      "url": "https://x.com/i/trending/2137589359557632403",
+      "tickers": [
+        "QQQ"
+      ]
+    },
+    {
+      "id": "2137550896426807511",
+      "title": "Everli Stock Surges After Joining Anthropic's Claude Partner Network",
+      "hook": "Everli's shares rocketed over 100% in pre-market trading, fueled by news of its entry into Anthropic’s AI partner program. CEO Salvatore Palella called it the first step toward an AI-powered grocery future.",
+      "summary": "Everli Global Holdings (Nasdaq: EVRL), a fresh Nasdaq SPAC listing from late November, announced membership in Anthropic’s Claude Partner Network to integrate AI into its e-grocery marketplace, white-label tools, and logistics for retailers mainly in Italy. Chairman Palella linked the move to his vision of a 'Grocery Platform for the Age of Super Intelligence,' where AI handles recommendations, substitutions, and routing. The news drove the stock from around $0.34 to top pre-market gainer status amid high volatility typical of low-float small caps.",
+      "zh_title": "Everli 加入 Anthropic 的 Claude 合作伙伴网络后股价上涨",
+      "zh_summary": "新上市的纳斯达克公司 Everli 宣布加入 Anthropic 的 Claude 合作伙伴网络，计划将 AI 用于其线上杂货平台和物流业务。消息推动其股价从约 0.34 美元上涨，成为盘前涨幅较大的股票。",
+      "category": "News",
+      "keywords": [],
+      "updated_at": "2026-12-28T14:14:03.000Z",
+      "url": "https://x.com/i/trending/2137550896426807511",
+      "tickers": [
+        "EVRL"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "2137796379959263597",
+      "text": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets https://t.co/zYRFuXg4iJ",
+      "created_at": "2026-12-29T06:22:29.000Z",
+      "lang": "en",
+      "url": "https://x.com/CNBC/status/2137796379959263597",
+      "tickers": [],
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 13804,
+        "like_count": 12,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 3
+      },
+      "author": {
+        "id": "20402945",
+        "name": "CNBC",
+        "username": "CNBC",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999829242431811587/iTRuu0Me_normal.jpg"
+      }
+    },
+    {
+      "id": "2137695529408909557",
+      "text": "Polymarket now gives a 47% chance that the Fed makes no rate cuts at all in 2027.\n\nBut the Fed's own dot plot points the other way: officials project two more rate hikes next year, and 17 of 18 see rates higher by the end of 2027. https://t.co/QxOX1ZE6bh",
+      "created_at": "2026-12-28T23:41:45.000Z",
+      "lang": "en",
+      "url": "https://x.com/unusual_whales/status/2137695529408909557",
+      "tickers": [],
+      "metrics": {
+        "bookmark_count": 13,
+        "impression_count": 103892,
+        "like_count": 117,
+        "quote_count": 10,
+        "reply_count": 68,
+        "retweet_count": 10
+      },
+      "author": {
+        "id": "1200616796295847936",
+        "name": "unusual_whales",
+        "username": "unusual_whales",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1714107328134516736/dLZGJPm7_normal.png"
+      }
+    },
+    {
+      "id": "2137689444547203247",
+      "text": "These stocks were the S&P 500, Nasdaq and Dow's top market movers for the day — December 28, 2026. 📈📉\n\nRead more: https://t.co/qY6mcZjCZS https://t.co/P8Kg7WdYmb",
+      "created_at": "2026-12-28T23:17:34.000Z",
+      "lang": "en",
+      "url": "https://x.com/CNBC/status/2137689444547203247",
+      "tickers": [],
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 27708,
+        "like_count": 50,
+        "quote_count": 2,
+        "reply_count": 9,
+        "retweet_count": 8
+      },
+      "author": {
+        "id": "20402945",
+        "name": "CNBC",
+        "username": "CNBC",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999829242431811587/iTRuu0Me_normal.jpg"
+      }
+    },
+    {
+      "id": "2137687586415976870",
+      "text": "S&P 500 futures slip after major averages kick off final trading week of 2026 on a losing note: Live updates https://t.co/k4uH8cHH1B",
+      "created_at": "2026-12-28T23:10:11.000Z",
+      "lang": "en",
+      "url": "https://x.com/CNBC/status/2137687586415976870",
+      "tickers": [],
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 22026,
+        "like_count": 27,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 2
+      },
+      "author": {
+        "id": "20402945",
+        "name": "CNBC",
+        "username": "CNBC",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999829242431811587/iTRuu0Me_normal.jpg"
+      }
+    },
+    {
+      "id": "2137685633107710092",
+      "text": "Tuesday's big stock stories: What’s likely to move the market in the next trading session https://t.co/dn0wrfEvmx",
+      "created_at": "2026-12-28T23:02:25.000Z",
+      "lang": "en",
+      "url": "https://x.com/CNBC/status/2137685633107710092",
+      "tickers": [],
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 20684,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 2
+      },
+      "author": {
+        "id": "20402945",
+        "name": "CNBC",
+        "username": "CNBC",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999829242431811587/iTRuu0Me_normal.jpg"
+      }
+    },
+    {
+      "id": "2137680005559943325",
+      "text": "S&P 500 REBALANCE\n\nAxiom Solutions $AXM will be added to the S&P 500 before the markets open on January 4th replacing Aptiv $APTV in the index https://t.co/X5NPW7p7gR",
+      "created_at": "2026-12-28T22:40:04.000Z",
+      "lang": "en",
+      "url": "https://x.com/StockMKTNewz/status/2137680005559943325",
+      "tickers": [
+        "AXM",
+        "APTV"
+      ],
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 27974,
+        "like_count": 39,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 6
+      },
+      "author": {
+        "id": "1250830691824283648",
+        "name": "Evan",
+        "username": "StockMKTNewz",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1366208150211350534/GfAPwpyD_normal.jpg"
+      }
+    },
+    {
+      "id": "2137649034919833747",
+      "text": "JUST IN: Oil stocks in US strategic petroleum reserve fall to lowest level on record, per Reuters",
+      "created_at": "2026-12-28T20:37:00.000Z",
+      "lang": "en",
+      "url": "https://x.com/unusual_whales/status/2137649034919833747",
+      "tickers": [],
+      "metrics": {
+        "bookmark_count": 49,
+        "impression_count": 149319,
+        "like_count": 1268,
+        "quote_count": 27,
+        "reply_count": 75,
+        "retweet_count": 175
+      },
+      "author": {
+        "id": "1200616796295847936",
+        "name": "unusual_whales",
+        "username": "unusual_whales",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1714107328134516736/dLZGJPm7_normal.png"
+      }
+    },
+    {
+      "id": "2137645421145047281",
+      "text": "All these stocks hit new 52 WEEK HIGHS at some point today\n\nVerizon $VZ\nSentinelOne $S\nVisa $V\nAbercrombie & Fitch $ANF\nRubrik $RBRK\nBrookfield Infrastructure $BIP\nWelltower $WELL\nAmerican Healthcare REIT $AHR\nConcentra $CON\nAmerican Tower $AMT\nMastercard $MA\nSabra REIT $SBRA",
+      "created_at": "2026-12-28T20:22:38.000Z",
+      "lang": "en",
+      "url": "https://x.com/StockMKTNewz/status/2137645421145047281",
+      "tickers": [
+        "VZ",
+        "S",
+        "V",
+        "ANF",
+        "RBRK",
+        "BIP",
+        "WELL",
+        "AHR",
+        "CON",
+        "AMT",
+        "MA",
+        "SBRA"
+      ],
+      "metrics": {
+        "bookmark_count": 53,
+        "impression_count": 43510,
+        "like_count": 139,
+        "quote_count": 2,
+        "reply_count": 18,
+        "retweet_count": 14
+      },
+      "author": {
+        "id": "1250830691824283648",
+        "name": "Evan",
+        "username": "StockMKTNewz",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1366208150211350534/GfAPwpyD_normal.jpg"
+      }
+    },
+    {
+      "id": "2137629735391822027",
+      "text": "U.S. investors double down on domestic prediction markets after regulatory losses in India https://t.co/6GGh9BjYQL",
+      "created_at": "2026-12-28T19:20:18.000Z",
+      "lang": "en",
+      "url": "https://x.com/CNBC/status/2137629735391822027",
+      "tickers": [],
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 27780,
+        "like_count": 41,
+        "quote_count": 7,
+        "reply_count": 15,
+        "retweet_count": 18
+      },
+      "author": {
+        "id": "20402945",
+        "name": "CNBC",
+        "username": "CNBC",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999829242431811587/iTRuu0Me_normal.jpg"
+      }
+    },
+    {
+      "id": "2137619536631173195",
+      "text": "The housing market is still struggling, but prices keep rising. Here's why https://t.co/OC7ljks6M7",
+      "created_at": "2026-12-28T18:39:47.000Z",
+      "lang": "en",
+      "url": "https://x.com/CNBC/status/2137619536631173195",
+      "tickers": [],
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 35808,
+        "like_count": 44,
+        "quote_count": 2,
+        "reply_count": 23,
+        "retweet_count": 11
+      },
+      "author": {
+        "id": "20402945",
+        "name": "CNBC",
+        "username": "CNBC",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999829242431811587/iTRuu0Me_normal.jpg"
+      }
+    },
+    {
+      "id": "2137604872195248580",
+      "text": "The S&P 500 currently has a higher weighting to Nvidia $NVDA stock than the NASDAQ 100 https://t.co/0UJJble6Bc",
+      "created_at": "2026-12-28T17:41:30.000Z",
+      "lang": "en",
+      "url": "https://x.com/StockMKTNewz/status/2137604872195248580",
+      "tickers": [
+        "NVDA"
+      ],
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 35588,
+        "like_count": 136,
+        "quote_count": 2,
+        "reply_count": 43,
+        "retweet_count": 14
+      },
+      "author": {
+        "id": "1250830691824283648",
+        "name": "Evan",
+        "username": "StockMKTNewz",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1366208150211350534/GfAPwpyD_normal.jpg"
+      }
+    },
+    {
+      "id": "2137598588498657373",
+      "text": "Wells Fargo said its target range for the S&P 500 at the end of 2027 is ...\n\n8,200 to 8,400 https://t.co/Slz6BxU44O",
+      "created_at": "2026-12-28T17:16:32.000Z",
+      "lang": "en",
+      "url": "https://x.com/StockMKTNewz/status/2137598588498657373",
+      "tickers": [],
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 30753,
+        "like_count": 96,
+        "quote_count": 2,
+        "reply_count": 25,
+        "retweet_count": 4
+      },
+      "author": {
+        "id": "1250830691824283648",
+        "name": "Evan",
+        "username": "StockMKTNewz",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1366208150211350534/GfAPwpyD_normal.jpg"
+      }
+    },
+    {
+      "id": "2137582755881853320",
+      "text": "Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027 https://t.co/5lydTq7AtK",
+      "created_at": "2026-12-28T16:13:38.000Z",
+      "lang": "en",
+      "url": "https://x.com/CNBC/status/2137582755881853320",
+      "tickers": [],
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 24569,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 0
+      },
+      "author": {
+        "id": "20402945",
+        "name": "CNBC",
+        "username": "CNBC",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999829242431811587/iTRuu0Me_normal.jpg"
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# AI Cost Saver
+
+AI Cost Saver is a free bilingual (English + Simplified Chinese) calculator that compares monthly AI subscriptions with pay-as-you-go API pricing. It estimates everyday usage and compares ChatGPT Plus, Claude Pro, Google AI Pro, and SuperGrok against public API rates.
+
+URL: https://ai-cost-saver.apps.grok.bot
+
+AI 省钱计算器：免费中英双语工具，对比 ChatGPT Plus、Claude Pro、Google AI Pro、SuperGrok 月卡与 API 按量费用。

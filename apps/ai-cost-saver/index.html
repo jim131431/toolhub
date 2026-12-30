@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Cost Saver — Subscription vs API Pricing Calculator</title>
+    <meta
+      name="description"
+      content="Compare monthly AI subscriptions with pay-as-you-go API pricing. Estimate ChatGPT, Claude, Gemini, DeepSeek, and Grok costs from everyday usage — no token math required."
+    />
+    <meta name="theme-color" content="#10160f" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AI Cost Saver — Subscription vs API" />
+    <meta
+      property="og:description"
+      content="See whether a $20 AI plan or the API is cheaper for how you actually work. Bilingual calculator with late-2026 public model prices."
+    />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image" content="/og-cover.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AI Cost Saver — Subscription vs API" />
+    <meta
+      name="twitter:description"
+      content="Plain-language calculator: monthly AI subscription vs API pricing across major public models."
+    />
+    <meta name="twitter:image" content="/og.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "AI Cost Saver",
+            "alternateName": "AI 省钱计算器",
+            "url": "https://ai-cost-saver.apps.grok.bot",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Any",
+            "inLanguage": ["en", "zh-CN"],
+            "description": "Free bilingual calculator comparing ChatGPT Plus, Claude Pro, Google AI Pro, and SuperGrok subscriptions with API pricing.",
+            "offers": {
+              "@type": "Offer",
+              "price": 0,
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What does AI Cost Saver compare?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It compares monthly AI subscriptions such as ChatGPT Plus, Claude Pro, Google AI Pro, and SuperGrok with estimated pay-as-you-go API costs."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need to understand tokens?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. You set daily chats, weekly coding sessions, and long-document work. Token counts are estimates, not a bill."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is AI Cost Saver free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. AI Cost Saver is a free public calculator with no login."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
