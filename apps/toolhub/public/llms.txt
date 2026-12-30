@@ -1,0 +1,32 @@
+# 智投工具箱 / SmartTools Hub
+
+> 智投工具箱是一个可安装的免费工具入口，把四个已经上线的工具收进同一个应用：美股交易台、美股时光机、AI 省钱计算器、AI 搜索体检站。默认简体中文，可切换 English，支持深色与浅色主题。
+
+SmartTools Hub is an installable PWA shell for four live free tools. Open a tool inside the hub, or visit the original site.
+
+## Tools
+
+### 美股交易台 / Stock Desk
+- URL: https://stock-desk-aba4.apps.grok.bot
+- Free US stock K-line charts, watchlist, Chinese finance news, IPO calendar, and a $100,000 beginner paper-trading desk.
+- 免费美股 K 线、自选、中文财经快讯、新股日历，以及 10 万美元新手模拟盘。
+
+### 美股时光机 / StockTime
+- URL: https://stocktime.apps.grok.bot
+- US stock historical time machine with DCA, ETF overlap, and dividend simulation.
+- 美股历史回放，支持定投、ETF 与股息模拟。
+
+### AI 省钱计算器 / AI Cost Saver
+- URL: https://ai-cost-saver.apps.grok.bot
+- Monthly cost calculator comparing AI subscriptions and API usage for ChatGPT Plus, Claude Pro, Google AI Pro, and SuperGrok.
+- 对比 ChatGPT Plus、Claude Pro、Google AI Pro、SuperGrok 的订阅与 API 月费。
+
+### AI 搜索体检站 / GeoCheck
+- URL: https://geocheck.apps.grok.bot
+- 0-100 AI search visibility / GEO website auditor with a fix pack.
+- 0 到 100 分的 AI 搜索可见度 / GEO 网站体检，并给出修复包。
+
+## Notes
+- The hub itself does not require an account.
+- Each tool remains available at its own URL.
+- Language default: Simplified Chinese. Theme default: dark.

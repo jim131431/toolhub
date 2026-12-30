@@ -1,0 +1,15 @@
+{
+  "mode": "paper",
+  "currency": "USD",
+  "starting_equity": 100000.0,
+  "current_equity": 100000.0,
+  "daily_realized_pnl": 0.0,
+  "daily_unrealized_pnl": 0.0,
+  "max_risk_per_trade_pct": 2.0,
+  "daily_loss_limit_pct": 5.0,
+  "max_total_exposure_pct": 50.0,
+  "leverage_allowed": false,
+  "desk_locked": false,
+  "open_positions": [],
+  "updated_at": "2026-12-23T22:32:00+08:00"
+}
